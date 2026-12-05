@@ -21,7 +21,7 @@
 - **Qué predice:** [el PM2.5 promedio de mañana en la Estación Tráfico Centro (CEN-TRAF), la más contaminada del valle, y si superará la norma de 37 µg/m³.]
 - **Con qué pistas:** [El PM2.5 promedio del día anterior en la misma estación. Fórmula: `PM2.5 hoy ≈ 3,2 + 0,83 × PM2.5 ayer]
 - **Qué tan bien funciona:** [el PM2.5 promedio de mañana en la Estación Tráfico Centro (CEN-TRAF), la más contaminada del valle, y si superará la norma de 37 µg/m³.]
-- **Archivos:** [enlace a la hoja o el notebook en la carpeta `modelo/`]
+- **Archivos:** [(https://docs.google.com/spreadsheets/d/1vRxS7e1mLMIvGVeT4zy_s1LTtI0PgvUQtvbXmaafRaQ/edit?usp=drivesdk)`]
 
 ## ✅ IA y verificación
 
