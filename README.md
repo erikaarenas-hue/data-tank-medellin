@@ -7,10 +7,10 @@
 **Taller:** Data Tank · EstudIA · Universidad EAFIT · 5 de diciembre de 2026
 
 ## ❓ La pregunta
-[¿podemos predecir el PM2.5 de mañana a partir de los datos de hoy?]
+[¿Se puede predecir un día con aire malo en el Valle de Aburrá a partir de los días anteriores?]
 
 ## 💡 El hallazgo
-[el PM2.5 de ayer explica cerca del 69 % de la variación del de hoy (R² ≈ 0,69)]
+[Si ayer una estación superó la norma de PM2.5 (37 µg/m³), hoy tiene un **61 %** de probabilidad de volver a superarla; si ayer no la superó, la probabilidad es apenas **1,3 %**: casi **50 veces menos**]
 
 ![Nuestro gráfico] 
 <img width="609" height="547" alt="313" src="https://github.com/user-attachments/assets/2d6a5bb7-e118-40ae-8256-c9f474bd3b67" />
@@ -18,21 +18,22 @@
 
 ## 🤖 El modelo
 - **Ruta:** [🌱 Semilla (Sheets)]
-- **Qué predice:** [El nivel de PM2.5 de hoy]
-- **Con qué pistas:** [...]
-- **Qué tan bien funciona:** [El error promedio es de 3,2 µg/m³, algo mejor que suponer que hoy será igual que ayer (3,4) y mucho mejor que usar siempre el promedio (5,8)]
+- **Qué predice:** [El PM2.5 promedio de hoy en cada estación y si superará la norma de 37 µg/m³]
+- **Con qué pistas:** [El PM2.5 promedio del día anterior en la misma estación. Fórmula: `PM2.5 hoy ≈ 3,2 + 0,83 × PM2.5 ayer]
+- **Qué tan bien funciona:** [se equivoca en promedio **3,2 µg/m³** y su R² es **0,69**. Como alerta ("mañana supera la norma si hoy pasó de 37") acierta el 98 % de los días y detecta 6 de cada 10 días malos]
 - **Archivos:** [enlace a la hoja o el notebook en la carpeta `modelo/`]
 
 ## ✅ IA y verificación
 
-- **Lo que hizo Claude:** [...]
-- **Lo que verificamos nosotros:** [la cifra que comprobamos y cómo]
+- **Lo que hizo Claude:** [Explicó las columnas, propuso la pregunta, emparejó cada día con el anterior por estación (5.669 pares), calculó la fórmula, las probabilidades y el gráfico, y redactó este README]
+- **Lo que verificamos nosotros:** [abrimos `aire_pm25_diario.csv` en Google Sheets y contamos con `=CONTAR.SI(N:N;"SI")` los días que superan la norma: 180 de 5.832, la misma cifra que usó Claude]
 
 ## 📣 Nuestra recomendación
-[¿Qué debería hacer la ciudad con este hallazgo?]
+[¿Qué debería hacer la ciudad con este hallazgo?
+La ciudad debería activar alertas desde el **primer día** que una estación supere la norma, no esperar a varios días seguidos: lo más probable es que el siguiente también sea malo. Además, 171 de los 180 días malos (95 %) cayeron entre febrero y abril, así que esa temporada necesita vigilancia reforzada]
 
 ## 🧠 Lo que aprendimos
-[Una o dos frases.]
+[El aire de hoy se parece mucho al de ayer: con una sola pista y una fórmula de Sheets ya se puede hacer una alerta útil. Para predecir también el *primer* día malo de un episodio harían falta más pistas, como el clima]
 
 ---
 **Datos:** ver [`datos/README.md`](datos/README.md) para las fuentes y licencias.
