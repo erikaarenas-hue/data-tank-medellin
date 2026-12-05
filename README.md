@@ -12,7 +12,7 @@
 ## 💡 El hallazgo
 [el PM2.5 de ayer explica cerca del 69 % de la variación del de hoy (R² ≈ 0,69)]
 
-![Nuestro gráfico](<img width="609" height="547" alt="313" src="https://github.com/user-attachments/assets/baa4f4ae-12f6-49e5-b63b-29a1df04bd5e" />) 
+![Nuestro gráfico] 
 <img width="609" height="547" alt="313" src="https://github.com/user-attachments/assets/2d6a5bb7-e118-40ae-8256-c9f474bd3b67" />
 
 
