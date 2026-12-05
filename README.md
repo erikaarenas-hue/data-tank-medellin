@@ -12,8 +12,7 @@
 ## 💡 El hallazgo
 [el PM2.5 de ayer explica cerca del 69 % de la variación del de hoy (R² ≈ 0,69)]
 
-![Nuestro gráfico](<img width="609" height="547" alt="image" src="https://github.com/user-attachments/assets/197fc45c-8eff-4eda-8d06-be32192468da" />
-)
+![Nuestro gráfico](<img width="609" height="547" alt="313" src="https://github.com/user-attachments/assets/baa4f4ae-12f6-49e5-b63b-29a1df04bd5e" />)
 
 
 ## 🤖 El modelo
@@ -23,7 +22,7 @@
 - **Qué tan bien funciona:** [El error promedio es de 3,2 µg/m³, algo mejor que suponer que hoy será igual que ayer (3,4) y mucho mejor que usar siempre el promedio (5,8)]
 - **Archivos:** [enlace a la hoja o el notebook en la carpeta `modelo/`]
 
-## ✅ IA y verificación<img width="609" height="547" alt="313" src="https://github.com/user-attachments/assets/b6c39cfb-5c55-4e39-bd4e-01aeebfc4e67" />
+## ✅ IA y verificación
 
 - **Lo que hizo Claude:** [...]
 - **Lo que verificamos nosotros:** [la cifra que comprobamos y cómo]
