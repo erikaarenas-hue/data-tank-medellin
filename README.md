@@ -1,7 +1,5 @@
 # 🦈 [4Sigma] · Data Tank Medellín
 
-> ✏️ **Instrucciones:** este README es la cara de su proyecto. Reemplacen todo lo que está entre [corchetes]. Para editar: clic en el lápiz ✏️ arriba a la derecha › escriban › **Commit changes**. Borren este recuadro cuando terminen.
-
 **Encargo:** [Aire]
 **Equipo:** [@erikaarenas-hue (Capitán del repo) · @mariaassis01 (Domador de la IA) · @paulacerpa (Analista) · @andres-dstos (Anfitrión)]
 **Taller:** Data Tank · EstudIA · Universidad EAFIT · 5 de diciembre de 2026
